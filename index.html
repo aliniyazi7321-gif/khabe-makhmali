@@ -2,129 +2,148 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>چارسو | بازار آنلاین</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>چارسو — خرید و فروش</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
 <style>
-:root{--o:#E8590C;--od:#B8430A;--bg:#FFF8F1;--ink:#2B1B10;--mut:#7A6556;--line:#F0DCCB}
-*{box-sizing:border-box;margin:0}
-body{font-family:Vazirmatn,"Samsung Sans",Tahoma,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
-header{background:var(--o);color:#fff;padding:14px 16px 18px}
-.top{display:flex;align-items:center;gap:10px}
-.top h1{font-size:24px;flex:1}
-.sell{background:#fff;color:var(--od);border:0;border-radius:10px;padding:8px 14px;font:inherit;font-weight:700}
-.search{margin-top:12px}
-.search input{width:100%;border:0;border-radius:10px;padding:12px 14px;font:inherit}
-main{padding:16px;max-width:760px;margin:auto}
-h2{font-size:18px;margin:18px 0 10px}
-.cats{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
-.cats button{flex:none;background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 14px;font:inherit;color:var(--ink)}
-.cats button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.pic{height:92px;background:var(--line)}
-.item div.t{padding:8px 10px 10px}
-.item b{display:block;font-size:15px}
-.item span{font-size:13px;color:var(--mut)}
-.item em{display:block;font-style:normal;color:var(--od);font-weight:700;margin-top:2px}
-#none{display:none;color:var(--mut);padding:20px 0;text-align:center}
-#form{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:16px}
-#form h2{margin-top:0}
-#form label{display:block;font-size:14px;margin-top:10px}
-#form input,#form select{width:100%;border:1px solid var(--line);border-radius:8px;padding:10px;font:inherit;background:#fff}
-#form .row{display:flex;gap:8px;margin-top:14px}
-#form .row button{flex:1;border:0;border-radius:10px;padding:10px;font:inherit;font-weight:700}
-#save{background:var(--o);color:#fff}
-#cancel{background:var(--line);color:var(--ink)}
-#err{color:#C92A2A;font-size:13px;min-height:20px}
-footer{text-align:center;color:var(--mut);font-size:13px;padding:24px 16px}
+:root{--bg:#f3f6f5;--card:#fff;--ink:#14201f;--mute:#5d6e6c;--line:#d9e2e0;--brand:#0f5c5c;--on-brand:#fff;--accent:#f2b632;--on-accent:#2a1f00;--danger:#b3261e;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1716;--card:#16231f;--ink:#e8f0ee;--mute:#9bb0ac;--line:#28403b;--brand:#4fb3a9;--on-brand:#06221f;--accent:#f2b632;--on-accent:#2a1f00;--danger:#ff8a80}}
+:root[data-theme="dark"]{--bg:#0e1716;--card:#16231f;--ink:#e8f0ee;--mute:#9bb0ac;--line:#28403b;--brand:#4fb3a9;--on-brand:#06221f;--danger:#ff8a80}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Vazirmatn",Tahoma,"Segoe UI",sans-serif;line-height:1.7}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 10px}
+h1{display:flex;align-items:center;gap:10px;margin:0;font-size:1.7rem;font-weight:800;color:var(--brand)}
+.sub{margin:0;color:var(--mute);font-size:.95rem}
+button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.primary{background:var(--accent);color:var(--on-accent);border-color:transparent;font-weight:800;padding:10px 18px}
+.tools{display:flex;flex-direction:column;gap:10px;margin:14px 0 18px}
+input,select,textarea{font:inherit;width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.chips button{white-space:nowrap;border-radius:999px;padding:6px 14px}
+.chips button[aria-pressed="true"]{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.pic{font-size:3rem;text-align:center;padding:22px 0;background:var(--line)}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.title{font-weight:800}
+.price{color:var(--brand);font-weight:800}
+.meta{color:var(--mute);font-size:.85rem}
+.desc{font-size:.9rem;margin:2px 0 6px}
+.row{display:flex;gap:8px;margin-top:auto}
+.row button{flex:1}
+.buy{background:var(--brand);color:var(--on-brand);border-color:transparent;font-weight:600}
+.del{color:var(--danger);flex:0 0 auto!important}
+.phone{display:block;text-align:center;padding:8px;border-radius:10px;background:var(--line);font-weight:800;color:var(--ink);text-decoration:none;direction:ltr}
+.empty{grid-column:1/-1;text-align:center;color:var(--mute);padding:40px 0}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);width:min(440px,92vw);padding:18px}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+label{display:block;font-size:.9rem;margin:10px 0 4px;color:var(--mute)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.actions{display:flex;gap:10px;margin-top:16px}
+.actions .primary{flex:1}
+.err{color:var(--danger);font-size:.85rem;min-height:1.2em;margin:8px 0 0}
+.note{margin-top:28px;color:var(--mute);font-size:.82rem;text-align:center}
 </style>
 </head>
 <body>
-<header>
-  <div class="top">
-    <svg width="40" height="40" viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#fff"/><circle cx="32" cy="32" r="14" fill="#E8590C"/><circle cx="88" cy="32" r="14" fill="#F6B58C"/><circle cx="32" cy="88" r="14" fill="#F6B58C"/><circle cx="88" cy="88" r="14" fill="#E8590C"/><circle cx="60" cy="60" r="8" fill="#FFD8A8"/></svg>
-    <h1>چارسو</h1>
-    <button class="sell" id="open">ثبت آگهی</button>
+<div class="wrap">
+  <header>
+    <div>
+      <h1><svg width="44" height="44" viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#0f5c5c"/><path d="M32 90V58a28 28 0 0 1 56 0v32z" fill="#fff"/><path d="M46 56h28M66 48l8 8-8 8" fill="none" stroke="#0f5c5c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M74 74H46M54 66l-8 8 8 8" fill="none" stroke="#f2b632" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="26" y="92" width="68" height="7" rx="3.5" fill="#f2b632"/></svg>چارسو</h1>
+      <p class="sub">هر چیزی را بخرید یا بفروشید</p>
+    </div>
+    <button class="primary" id="add">ثبت آگهی</button>
+  </header>
+
+  <div class="tools">
+    <input id="q" type="search" placeholder="جستجو در آگهی‌ها…" aria-label="جستجو">
+    <div class="chips" id="chips"></div>
   </div>
-  <div class="search"><input id="q" type="search" placeholder="دنبال چی می‌گردی؟" aria-label="جستجو"></div>
-</header>
-<main>
-  <div id="form">
-    <h2>ثبت آگهی جدید</h2>
-    <label for="f-t">عنوان کالا</label>
-    <input id="f-t" maxlength="60">
-    <label for="f-c">دسته‌بندی</label>
-    <select id="f-c"><option>موبایل</option><option>لوازم خانه</option><option>پوشاک</option><option>کتاب</option><option>دوچرخه</option><option>ورزش</option><option>خودرو</option><option>سایر</option></select>
-    <label for="f-p">قیمت (تومان)</label>
-    <input id="f-p" inputmode="numeric">
-    <label for="f-l">شهر</label>
-    <input id="f-l" maxlength="30">
-    <p id="err"></p>
-    <div class="row"><button id="save">ثبت</button><button id="cancel">انصراف</button></div>
-  </div>
-  <div class="cats" id="cats">
-    <button class="on" data-c="">همه</button>
-    <button data-c="موبایل">موبایل</button>
-    <button data-c="لوازم خانه">لوازم خانه</button>
-    <button data-c="پوشاک">پوشاک</button>
-    <button data-c="کتاب">کتاب</button>
-    <button data-c="دوچرخه">دوچرخه</button>
-    <button data-c="ورزش">ورزش</button>
-    <button data-c="خودرو">خودرو</button>
-    <button data-c="سایر">سایر</button>
-  </div>
-  <h2>آگهی‌های تازه</h2>
+
   <div class="grid" id="grid"></div>
-  <p id="none">آگهی‌ای پیدا نشد. عبارت دیگری را جستجو کن.</p>
-</main>
-<footer>چارسو؛ بازار آنلاین، از همه برای همه</footer>
+  <p class="note">این نسخه‌ی آزمایشی است؛ آگهی‌ها فقط در مرورگر خودتان ذخیره می‌شوند.</p>
+</div>
+
+<dialog id="dlg">
+  <h2 style="margin:0 0 4px;font-size:1.2rem">آگهی جدید</h2>
+  <label for="f-title">عنوان</label>
+  <input id="f-title" maxlength="60">
+  <div class="two">
+    <div><label for="f-price">قیمت (تومان)</label><input id="f-price" inputmode="numeric"></div>
+    <div><label for="f-cat">دسته‌بندی</label><select id="f-cat"></select></div>
+  </div>
+  <div class="two">
+    <div><label for="f-name">نام شما</label><input id="f-name" maxlength="30"></div>
+    <div><label for="f-city">شهر</label><input id="f-city" maxlength="30"></div>
+  </div>
+  <label for="f-phone">شماره‌ی تماس</label>
+  <input id="f-phone" inputmode="tel" dir="ltr" style="text-align:right">
+  <label for="f-desc">توضیحات</label>
+  <textarea id="f-desc" rows="3" maxlength="300"></textarea>
+  <p class="err" id="err" role="alert"></p>
+  <div class="actions">
+    <button class="primary" id="save">انتشار آگهی</button>
+    <button id="cancel">انصراف</button>
+  </div>
+</dialog>
+
 <script>
-var items=[
-{n:"گوشی سامسونگ A54",c:"موبایل",p:"۸٬۵۰۰٬۰۰۰ تومان",l:"تهران"},
-{n:"یخچال ساید بای ساید",c:"لوازم خانه",p:"۲۵٬۰۰۰٬۰۰۰ تومان",l:"اصفهان"},
-{n:"کاپشن زمستانی",c:"پوشاک",p:"۱٬۲۰۰٬۰۰۰ تومان",l:"شیراز"},
-{n:"رمان کلیدر، دوره کامل",c:"کتاب",p:"۹۰۰٬۰۰۰ تومان",l:"مشهد"},
-{n:"آیفون ۱۳",c:"موبایل",p:"۳۲٬۰۰۰٬۰۰۰ تومان",l:"تبریز"},
-{n:"فرش دستباف",c:"لوازم خانه",p:"۱۸٬۰۰۰٬۰۰۰ تومان",l:"کاشان"}
+const CATS={"همه":"","موبایل و لپ‌تاپ":"📱","خانه و آشپزخانه":"🛋️","وسایل نقلیه":"🚲","لباس":"👕","کتاب و سرگرمی":"📚","سایر":"📦"};
+const names=Object.keys(CATS).slice(1);
+const SEED=[
+{id:"s1",t:"گوشی سامسونگ سالم",p:9500000,c:"موبایل و لپ‌تاپ",n:"مریم",city:"تهران",ph:"09120000001",d:"یک سال استفاده، با جعبه و شارژر.",mine:0},
+{id:"s2",t:"دوچرخه‌ی کوهستان",p:4200000,c:"وسایل نقلیه",n:"علی",city:"اصفهان",ph:"09120000002",d:"سایز ۲۶، ترمز دیسکی.",mine:0},
+{id:"s3",t:"کتاب‌های رمان (۱۰ جلد)",p:600000,c:"کتاب و سرگرمی",n:"سارا",city:"شیراز",ph:"09120000003",d:"همه‌ی کتاب‌ها تمیز و بدون خط‌خوردگی.",mine:0},
+{id:"s4",t:"سرویس قابلمه‌ی ۶ تکه",p:2800000,c:"خانه و آشپزخانه",n:"رضا",city:"تبریز",ph:"09120000004",d:"نو و در بسته‌بندی اصلی.",mine:0}
 ];
-var saved=[];
-try{saved=JSON.parse(localStorage.getItem("ads")||"[]")}catch(e){}
-function esc(s){return String(s).replace(/[&<>"']/g,function(c){return "&#"+c.charCodeAt(0)+";"})}
-var form=document.getElementById("form"),err=document.getElementById("err");
-function f(id){return document.getElementById(id)}
-f("open").onclick=function(){form.style.display="block";f("f-t").focus();window.scrollTo(0,0)};
-f("cancel").onclick=function(){form.style.display="none";err.textContent=""};
-f("save").onclick=function(){
-  var t=f("f-t").value.trim(),p=f("f-p").value.replace(/[^0-9۰-۹]/g,""),l=f("f-l").value.trim();
-  if(!t){err.textContent="عنوان کالا را بنویس.";return}
-  if(!p){err.textContent="قیمت را با عدد بنویس.";return}
-  if(!l){err.textContent="شهر را بنویس.";return}
-  var pn=p.replace(/[۰-۹]/g,function(d){return "۰۱۲۳۴۵۶۷۸۹".indexOf(d)});
-  saved.unshift({n:t,c:f("f-c").value,p:Number(pn).toLocaleString("fa-IR")+" تومان",l:l});
-  try{localStorage.setItem("ads",JSON.stringify(saved))}catch(e){}
-  f("f-t").value=f("f-p").value=f("f-l").value="";err.textContent="";form.style.display="none";
-  cat="";q.value="";
-  [].forEach.call(document.getElementById("cats").children,function(x,i){x.classList.toggle("on",i===0)});
-  show();
-};
-var cat="",grid=document.getElementById("grid"),q=document.getElementById("q"),none=document.getElementById("none");
-function show(){
-  var t=q.value.trim(),h="",k=0;
-  saved.concat(items).forEach(function(i){
-    if((!cat||i.c===cat)&&(!t||i.n.indexOf(t)>-1)){
-      k++;h+='<div class="item"><div class="pic"></div><div class="t"><b>'+esc(i.n)+'</b><span>'+esc(i.l)+'</span><em>'+esc(i.p)+'</em></div></div>';
-    }
-  });
-  grid.innerHTML=h;none.style.display=k?"none":"block";
-}
-document.getElementById("cats").addEventListener("click",function(e){
-  var b=e.target.closest("button");if(!b)return;
-  cat=b.getAttribute("data-c");
-  [].forEach.call(this.children,function(x){x.classList.toggle("on",x===b)});
-  show();
-});
-q.addEventListener("input",show);
-show();
+let items=[],cat="همه",open={};
+try{const s=localStorage.getItem("bz");items=s?JSON.parse(s):SEED}catch(e){items=SEED}
+const save=()=>{try{localStorage.setItem("bz",JSON.stringify(items))}catch(e){}};
+const $=id=>document.getElementById(id);
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
+const fa=n=>Number(n).toLocaleString("fa-IR");
+
+function chips(){const box=$("chips");box.textContent="";
+  Object.keys(CATS).forEach(k=>{const b=el("button","",k);b.setAttribute("aria-pressed",k===cat);
+    b.onclick=()=>{cat=k;chips();render()};box.appendChild(b)})}
+
+function render(){
+  const q=$("q").value.trim();
+  const list=items.filter(i=>(cat==="همه"||i.c===cat)&&(!q||(i.t+i.d+i.city).includes(q)));
+  const g=$("grid");g.textContent="";
+  if(!list.length){g.appendChild(el("div","empty","آگهی‌ای پیدا نشد. اولین آگهی را شما ثبت کنید."));return}
+  list.forEach(i=>{
+    const c=el("article","item");
+    c.appendChild(el("div","pic",CATS[i.c]||"📦"));
+    const b=el("div","body");
+    b.appendChild(el("div","title",i.t));
+    b.appendChild(el("div","price",fa(i.p)+" تومان"));
+    b.appendChild(el("div","meta",i.n+" ، "+i.city));
+    if(i.d)b.appendChild(el("p","desc",i.d));
+    if(open[i.id]){const a=el("a","phone",i.ph);a.href="tel:"+i.ph;b.appendChild(a)}
+    const r=el("div","row");
+    const buy=el("button","buy",open[i.id]?"بستن":"تماس برای خرید");
+    buy.onclick=()=>{open[i.id]=!open[i.id];render()};
+    r.appendChild(buy);
+    if(i.mine){const d=el("button","del","حذف");d.onclick=()=>{items=items.filter(x=>x.id!==i.id);save();render()};r.appendChild(d)}
+    b.appendChild(r);c.appendChild(b);g.appendChild(c)})}
+
+const sel=$("f-cat");names.forEach(n=>{const o=el("option","",n);o.value=n;sel.appendChild(o)});
+$("add").onclick=()=>{$("err").textContent="";$("dlg").showModal()};
+$("cancel").onclick=()=>$("dlg").close();
+$("save").onclick=()=>{
+  const t=$("f-title").value.trim(),n=$("f-name").value.trim(),ph=$("f-phone").value.trim();
+  const p=parseInt($("f-price").value.replace(/[^\d۰-۹]/g,ch=>"").replace(/[۰-۹]/g,d=>"۰۱۲۳۴۵۶۷۸۹".indexOf(d)),10);
+  if(!t||!n||!ph||isNaN(p)){$("err").textContent="عنوان، قیمت (فقط عدد)، نام و شماره‌ی تماس را پر کنید.";return}
+  items.unshift({id:"u"+Date.now(),t,p,c:sel.value,n,city:$("f-city").value.trim()||"—",ph,d:$("f-desc").value.trim(),mine:1});
+  save();["f-title","f-price","f-desc"].forEach(i=>$(i).value="");
+  $("dlg").close();cat="همه";chips();render()};
+$("q").oninput=render;
+chips();render();
 </script>
 </body>
 </html>
