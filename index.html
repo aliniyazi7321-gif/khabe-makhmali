@@ -1,63 +1,97 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#6a4934">
-<title>خواب مخملی | فروشگاه کالای خواب</title>
-<meta name="description" content="تولید و عرضه انواع کاور تشک، روفرشی کشدار، فرشینه، روتختی، پرده و کاور مبل؛ فروش عمده و تکی.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>خواب مخملی | تولید محصولات خانگی</title>
 <style>
-:root{--brown:#60432f;--brown2:#87664b;--gold:#c7a568;--cream:#f7f2e9;--paper:#fffdf9;--ink:#30271f;--muted:#82776c;--line:#e9dfd1;--shadow:0 12px 35px #49351b12}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8}
-a{color:inherit;text-decoration:none}button,input{font:inherit}.topline{background:var(--brown);color:#fff;text-align:center;padding:7px 12px;font-size:12px}
-.site-head{background:var(--paper);position:sticky;top:0;z-index:20;box-shadow:0 4px 18px #3a28100c}
-.head-inner{max-width:1180px;margin:auto;padding:13px 22px;display:grid;grid-template-columns:190px 1fr auto;gap:22px;align-items:center}
-.brand{display:flex;align-items:center;gap:10px;color:var(--brown);font-weight:800;font-size:22px;white-space:nowrap}.brand-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:23px;background:#fbf6ed}
-.search{display:flex;background:#f5f0e8;border:1px solid var(--line);border-radius:9px;overflow:hidden}.search input{width:100%;border:0;background:transparent;padding:11px 14px;outline:none}.search button{border:0;background:var(--brown);color:#fff;padding:0 18px;cursor:pointer}
-.head-actions{display:flex;gap:8px}.head-actions a{border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13px;color:var(--brown);white-space:nowrap}
-.nav{border-top:1px solid #f0e9df}.nav-inner{max-width:1180px;margin:auto;padding:0 22px;display:flex;gap:27px;align-items:center;overflow:auto;white-space:nowrap}.nav a{font-size:13px;padding:11px 0;color:#594737}.nav a:hover{color:#b18a4d}
-main{max-width:1180px;margin:auto;padding:22px}
-.hero{min-height:360px;border-radius:18px;overflow:hidden;position:relative;background:linear-gradient(90deg,#2c2118dd,#2c211833),url('https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:#fff;padding:48px}
-.hero-content{max-width:510px}.eyebrow{color:#ead4a9;font-size:13px;letter-spacing:.3px}.hero h1{font-size:clamp(28px,4vw,48px);line-height:1.5;margin:8px 0 12px}.hero p{margin:0 0 23px;color:#f6eee3}.primary{display:inline-block;background:var(--gold);color:#2d241a;padding:11px 23px;border-radius:8px;font-weight:700;font-size:14px}
-.features{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 34px}.feature{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px;display:flex;gap:12px;align-items:center}.feature-icon{font-size:23px;color:var(--gold)}.feature b{display:block;font-size:13px}.feature small{display:block;color:var(--muted);font-size:11px}
-.section-head{display:flex;justify-content:space-between;align-items:end;margin:28px 0 15px}.section-head h2{margin:0;color:var(--brown);font-size:23px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:12px}
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial;background:#faf7f0;color:#44352c;line-height:2}
+header{background:#4b352b;color:white;text-align:center;padding:25px}
+header h1{color:#e8c99b;font-size:34px;margin:0}
+nav{background:white;text-align:center;padding:12px;position:sticky;top:0}
+nav a{color:#513a2c;text-decoration:none;margin:8px;font-size:14px}
+.hero{text-align:center;padding:65px 18px;background:linear-gradient(135deg,#eee0ca,#faf5eb)}
+.hero h2{font-size:27px;color:#513a2c}
+.btn{display:inline-block;background:#72513a;color:white;text-decoration:none;padding:10px 24px;border-radius:30px;margin:8px}
+section{text-align:center;padding:35px 16px}
+section h2{color:#67472f}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:1000px;margin:auto}
+.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 3px 14px #ddd;padding-bottom:15px}
+.card img{width:100%;height:210px;object-fit:cover;display:block}
+.card h3{color:#694b35}
+.card p{padding:0 12px}
+.about{background:#eee5d8}
+.contact{background:#4b352b;color:white}
+.contact h2{color:#e8c99b}
+footer{background:#30231e;color:#ddd;text-align:center;padding:15px}
+</style>
+</head>
+<body>
+<header>
+<h1>خواب مخملی</h1>
+<p>زیبایی، آرامش و کیفیت در خانه شما</p>
+</header>
+
+<nav>
+<a href="#home">صفحه اصلی</a>
+<a href="#products">محصولات</a>
+<a href="#about">درباره ما</a>
+<a href="#contact">تماس با ما</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>به دنیای خواب مخملی خوش آمدید</h2>
+<p>تولیدکننده انواع کاور تشک، کاور مبل و محصولات پارچه‌ای با دوخت حرفه‌ای و امکان سفارش در رنگ و اندازه دلخواه شما.</p>
+<a class="btn" href="#products">مشاهده محصولات</a>
+<a class="btn" href="tel:09367361007">تماس با ما</a>
 </div>
- </section>
- <section class="features">
-  <div class="feature"><span class="feature-icon">✦</span><div><b>تولید سفارشی</b><small>امکان سفارش در سایز دلخواه</small></div></div>
-  <div class="feature"><span class="feature-icon">▧</span><div><b>تنوع رنگ و طرح</b><small>انتخاب مطابق سلیقه شما</small></div></div>
-  <div class="feature"><span class="feature-icon">⌂</span><div><b>فروش عمده و تکی</b><small>مناسب مشتریان و همکاران</small></div></div>
-  <div class="feature"><span class="feature-icon">➤</span><div><b>ارسال به سراسر ایران</b><small>هماهنگی سفارش و ارسال</small></div></div>
- </section>
- <section id="categories">
-  <div class="section-head"><div><h2>دسته‌بندی محصولات</h2><p>محصول مورد نظرتان را انتخاب کنید</p></div></div>
-  <div class="categories">
-   <a class="cat" href="#mattress"><div class="cat-icon">🛏️</div><b>کاور تشک</b></a>
-   <a class="cat" href="#rug"><div class="cat-icon">🧶</div><b>روفرشی کشدار</b></a>
-   <a class="cat" href="#farshineh"><div class="cat-icon">🪡</div><b>فرشینه</b></a>
-   <a class="cat" href="#bedspread"><div class="cat-icon">🛌</div><b>روتختی</b></a>
-   <a class="cat" href="#curtain"><div class="cat-icon">🪟</div><b>پرده</b></a>
-   <a class="cat" href="#sofa"><div class="cat-icon">🛋️</div><b>کاور مبل</b></a>
-  </div>
- </section>
- <section id="products">
-  <div class="section-head"><div><h2>محصولات خواب مخملی</h2><p>برای اطلاع از قیمت و ثبت سفارش با ما تماس بگیرید</p></div></div>
-  <div class="products" id="productGrid">
-   <article class="product" id="mattress" data-name="کاور تشک مخمل">
-    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=900&q=80" alt="تخت خواب با ملحفه و کاور تشک">
-    <div class="product-body"><h3>کاور تشک مخمل</h3><p>در دو طرح لاین و لوزی، ۱۲ رنگ متنوع و قابل تولید در سایزهای مختلف.</p><a href="https://wa.me/989367361007?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%DA%A9%D8%A7%D9%88%D8%B1%20%D8%AA%D8%B4%DA%A9%20%D9%85%D8%AE%D9%85%D9%84%20%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85%20%D9%82%DB%8C%D9%85%D8%AA%20%D8%AF%D8%A7%D8%B1%D9%85.">استعلام قیمت و سفارش</a></div>
-   </article>
-   <article class="product" id="rug" data-name="روفرشی کشدار">
-    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="فضای نشیمن و فرش">
-    <div class="product-body"><h3>روفرشی کشدار</h3><p>روفرشی با دوخت کشدار برای قرارگیری بهتر روی فرش؛ امکان سفارش سفارشی.</p><a href="https://wa.me/989367361007?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%B1%D9%88%D9%81%D8%B1%D8%B4%DB%8C%20%DA%A9%D8%B4%D8%AF%D8%A7%D8%B1%20%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85%20%D9%82%DB%8C%D9%85%D8%AA%20%D8%AF%D8%A7%D8%B1%D9%85.">استعلام قیمت و سفارش</a></div>
-   </article>
-   <article class="product" id="farshineh" data-name="فرشینه">
-    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="دکوراسیون داخلی منزل">
-    <div class="product-body"><h3>فرشینه</h3><p>محصولات فرشینه با امکان هماهنگی طرح و اندازه مورد نیاز شما.</p><a href="https://wa.me/989367361007?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%81%D8%B1%D8%B4%DB%8C%D9%86%D9%87%20%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85%20%D9%82%DB%8C%D9%85%D8%AA%20%D8%AF%D8%A7%D8%B1%D9%85.">استعلام قیمت و سفارش</a></div>
-   </article>
-   <article class="product" id="bedspread" data-name="روتختی">
-    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=80" alt="روتختی و کالای خواب">
-    <div class="product-body"><h3>روتختی</h3><p>انتخابی زیبا برای اتاق خواب؛ برای طرح‌ها و اندازه‌ها پیام بدهید.</p><a href="https://wa.me/989367361007?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%B1%D9%88%D8%AA%D8%AE%D8%AA%DB%8C%20%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85%20%D9%82%DB%8C%D9%85%D8%AA%20%D8%AF%D8%A7%D8%B1%D9%85.">استعلام قیمت و سفارش</a></div>.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:13px}.cat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:17px 8px;text-align:center;transition:.2s}.cat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.cat-icon{width:62px;height:62px;border-radius:50%;background:#f2e9dc;display:grid;place-items:center;margin:0 auto 8px;font-size:29px}.cat b{font-size:13px;color:var(--brown)}
+
+<section id="products">
+<h2>محصولات ما</h2>
+<p>زیبایی و کیفیت را با محصولات خواب مخملی تجربه کنید.</p>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700" alt="اتاق خواب و کاور تشک">
+<h3>کاور تشک کشدار</h3>
+<p>تولید در تمام سایزها و رنگ‌های متنوع با پارچه مخمل طرحدار.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700" alt="مبل و دکوراسیون">
+<h3>کاور مبل</h3>
+<p>دوخت سفارشی کاور مبل متناسب با اندازه و مدل مبلمان شما.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=700" alt="تخت و روتختی">
+<h3>محصولات سفارشی</h3>
+<p>تولید روتختی، روفرشی کشدار، پرده و محصولات پارچه‌ای.</p>
+</div>
+
+</div>
+</section>
+
+<section class="about" id="about">
+<h2>درباره خواب مخملی</h2>
+<p>خواب مخملی تولیدکننده محصولات پارچه‌ای خانگی است. ما با تکیه بر تجربه دوخت و تولید، محصولات را در اندازه‌ها و رنگ‌های متنوع و مطابق سفارش مشتری آماده می‌کنیم.</p>
+<p>فروش عمده و تکی | تولید سفارشی | تنوع رنگ و سایز</p>
+</section>
+
+<section class="contact" id="contact">
+<h2>با ما در ارتباط باشید</h2>
+<p>برای سفارش و دریافت اطلاعات بیشتر تماس بگیرید.</p>
+<a class="btn" style="background:#e8c99b;color:#44352c" href="tel:09367361007">۰۹۳۶۷۳۶۱۰۰۷</a>
+<br>
+<a class="btn" href="https://eitaa.com/">عضویت در کانال ایتا</a>
+</section>
+
+<footer>
+<p>خواب مخملی | تولید و عرضه محصولات پارچه‌ای خانگی</p>
+<p>تمام حقوق محفوظ است</p>
+</footer>
+</body>
+</html>
